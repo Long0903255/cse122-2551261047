@@ -1,0 +1,40 @@
+h1 {
+  color: #c2185b;
+  text-align: center;
+  font-size: 26px;
+  margin: 0 0 22px;
+}
+
+.bo-cuc-2-cot {
+  display: grid;
+  grid-template-columns: 220px 1fr;
+  gap: 24px;
+}
+
+.cot-trai img {
+  max-width: 100%;
+  height: auto;
+}
+
+.nhan-muc {
+  background: #ffc0cb;
+  font-weight: bold;
+  display: inline-block;
+  padding: 4px 10px;
+  font-size: 16px;
+  margin-bottom: 0px;
+}
+.ds-vuong {
+  line-height: 1.9;
+  list-style-type: square;
+  margin-bottom: 0px;
+}
+.ds.tron {
+  line-height: 1.9;
+  list-style-type: circle;
+}
+footer {
+  color: #0000ee;
+  text-align: center;
+  text-decoration: underline;
+}
