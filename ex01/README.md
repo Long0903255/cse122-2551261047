@@ -16,8 +16,8 @@ Bài thực hành giúp làm quen với cấu trúc cơ bản của một trang 
 ```text
 Bai01-BonMua/
 ├── index.html       # Trang HTML chính
-├── style.css        # Tệp định dạng CSS (nếu bài có sử dụng)
-├── images/          # Thư mục chứa hình ảnh (nếu có)
+├── style.css        # Tệp định dạng CSS
+├── images/          # Thư mục chứa hình ảnh
 └── README.md        # Tài liệu giới thiệu dự án
 ```
 
