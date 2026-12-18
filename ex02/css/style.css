@@ -1,3 +1,8 @@
+::root {
+  --gold-start: #c9a227;
+  --gold-end: ##a8861b;
+}
+
 .banner {
   max-width: 820px;
   padding: 28px 36px;
@@ -24,4 +29,14 @@
 
 .banner p {
   text-align: justify;
+}
+@media (max-width: 640px) {
+  .banner {
+    padding: 16px;
+  }
+  .anh-noi {
+    float: none;
+    width: 100%;
+    margin: 0 0 14px;
+  }
 }
