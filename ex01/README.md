@@ -1,49 +1,55 @@
-# Bài 01 – Trang thơ Bốn mùa
+# ex01 – Trang thơ “Bốn mùa”
 
 ## 1. Giới thiệu
 
-Đây là bài thực hành xây dựng một trang web giới thiệu bài thơ **Bốn mùa** bằng HTML và CSS.
-Trang web trình bày nội dung bài thơ theo bố cục rõ ràng, dễ đọc.
-Bài thực hành giúp làm quen với cấu trúc cơ bản của một trang HTML và cách định dạng giao diện bằng CSS.
+Bài thực hành xây dựng trang web trình bày bài thơ “Bốn mùa” bằng HTML5 và CSS3. Giao diện tập trung vào việc căn giữa nội dung, sử dụng màu sắc và kiểu chữ phù hợp để tạo nên một trang thơ đẹp mắt, dễ đọc.
 
 ## 2. Công nghệ sử dụng
 
-- HTML5: xây dựng cấu trúc và nội dung trang web.
-- CSS3: định dạng màu sắc, phông chữ, khoảng cách và bố cục.
+- **HTML5:** Sử dụng các thẻ `<article>`, `<h1>`, `<p>`, `<br>`, `<hr>` để xây dựng cấu trúc nội dung bài thơ.
+- **CSS3:** Sử dụng biến CSS (`:root`), Flexbox để căn giữa khối nội dung, định dạng màu chữ, màu nền và kiểu chữ in nghiêng.
 
 ## 3. Cấu trúc thư mục
 
 ```text
-Bai01-BonMua/
-├── index.html       # Trang HTML chính
-├── style.css        # Tệp định dạng CSS
-├── images/          # Thư mục chứa hình ảnh
-└── README.md        # Tài liệu giới thiệu dự án
+ex01/
+│
+├── index.html
+├── README.md
+│
+├── css/
+│   └── style.css
+│
+└── images/
+    └── avatar.png
 ```
-
-> Điều chỉnh tên tệp/thư mục trong phần này cho đúng với cấu trúc thực tế của repository.
 
 ## 4. Cách chạy chương trình
 
-1. Tải repository về máy hoặc mở repository bằng Visual Studio Code.
-2. Mở thư mục dự án trong Visual Studio Code.
-3. Mở tệp `index.html` bằng trình duyệt web.
-4. Nếu đã cài tiện ích Live Server, có thể nhấn chuột phải vào `index.html` và chọn **Open with Live Server**.
+1. Mở thư mục `ex01` bằng Visual Studio Code.
+2. Mở file `index.html` bằng trình duyệt web.
+3. Có thể sử dụng tiện ích Live Server để chạy chương trình.
 
 ## 5. Kết quả thực hiện
 
-Trang web hiển thị tiêu đề và nội dung bài thơ Bốn mùa theo yêu cầu của bài thực hành.
+Trang web trình bày bài thơ “Bốn mùa” với các đặc điểm:
 
-### Ảnh chụp kết quả
+- Tiêu đề bài thơ được căn giữa và nổi bật.
+- Nội dung thơ được trình bày theo từng đoạn.
+- Sử dụng màu sắc riêng biệt cho các đoạn thơ.
+- Các đường kẻ ngang giúp phân chia nội dung.
+- Giao diện có màu nền nhẹ nhàng, kết hợp chữ in nghiêng.
 
-![Ảnh kết quả bài ex01](image.png)
+### Ảnh kết quả
+
+![Ảnh kết quả ex01](images/avatar.png)
 
 ## 6. Thông tin sinh viên
 
-- Họ và tên: Nguyễn Thành Long
-- Mã sinh viên: 2551261047
-- Lớp: 67TTNT2
-- Môn học: Webprogramming
+- **Họ và tên:** Nguyễn Thành Long
+- **Mã sinh viên:** 2551261047
+- **Lớp:** 67TTNT2
+- **Môn học:** Webprogramming
 
 ## 7. Ghi chú
 
