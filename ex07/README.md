@@ -12,10 +12,12 @@ Bài thực hành xây dựng giao diện trang web giới thiệu chương trì
 ## 3. Cấu trúc thư mục
 
 ```text
-Bai-thuc-hanh/
+ex07/
 │
 ├── index.html
-├── style.css
+├── README.md
+├── css/
+│   └── style.css
 └── images/
     |__ avatar.jpg
     └── double-rich.png
