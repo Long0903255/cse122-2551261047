@@ -17,6 +17,7 @@ Bai-thuc-hanh/
 ├── index.html
 ├── style.css
 └── images/
+    |__ avatar.jpg
     └── double-rich.png
 ```
 
@@ -38,7 +39,7 @@ Giao diện trang web giới thiệu chương trình khuyến mãi dầu gội D
 
 ### Ảnh kết quả
 
-![Giao diện trang web Double Rich](images/double-rich.png)
+![Giao diện trang web Double Rich](images/avatar.jpg)
 
 ## 6. Thông tin sinh viên
 
