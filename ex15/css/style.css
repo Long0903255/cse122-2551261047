@@ -1,1 +1,101 @@
-/* ex15 - Ung dung May tinh bo tui don gian (Calculator) */
+:root {
+    --page-bg: #1e293b;
+    --shell-bg: #111827;
+    --screen-bg: #022c22;
+    --screen-text: #4ade80;
+    --btn-num: #25313f;
+    --btn-op: #0d6efd;
+    --btn-eq: #16a34a;
+    --btn-clear: #dc2626;
+    --white-color: #ffffff;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+    background-color: var(--page-bg);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.may-tinh {
+    width: 320px;
+    max-width: 100%;
+    background-color: var(--shell-bg);
+    border-radius: 16px;
+    padding: 18px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+}
+
+.man-hinh {
+    background-color: var(--screen-bg);
+    color: var(--screen-text);
+    font-family: "Courier New", monospace;
+    text-align: right;
+    border-radius: 10px;
+    padding: 14px 16px;
+    margin-bottom: 16px;
+}
+
+.phep-tinh {
+    min-height: 20px;
+    font-size: 14px;
+    opacity: 0.85;
+    margin-bottom: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.ket-qua {
+    font-size: 34px;
+    font-weight: 700;
+    line-height: 1.2;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+}
+
+.luoi-phim {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 9px;
+}
+
+.luoi-phim button {
+    height: 54px;
+    border: none;
+    border-radius: 10px;
+    color: var(--white-color);
+    font-size: 18px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.so {
+    background-color: var(--btn-num);
+}
+
+.op {
+    background-color: var(--btn-op);
+}
+
+.bang {
+    background-color: var(--btn-eq);
+}
+
+.xoa {
+    background-color: var(--btn-clear);
+}
+
+.rong {
+    grid-column: span 2;
+}
