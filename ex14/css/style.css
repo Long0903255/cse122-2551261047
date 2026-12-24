@@ -6,6 +6,7 @@
     --text-color: #333333;
     --white-color: #ffffff;
     --page-bg: #f6f8f5;
+    --shadow-soft: rgba(0, 0, 0, 0.08);
 }
 
 * {
@@ -25,6 +26,7 @@ body {
     max-width: 1020px;
     margin: 0 auto;
     background-color: var(--white-color);
+    box-shadow: 0 6px 20px var(--shadow-soft);
 }
 
 header {
@@ -43,6 +45,7 @@ header h1 {
     color: var(--dark-green);
     font-style: italic;
     font-size: 14px;
+    line-height: 1.5;
     padding: 14px 24px;
     border-bottom: 1px solid var(--border-color);
 }
@@ -59,6 +62,12 @@ header h1 {
     border-radius: 8px;
     overflow: hidden;
     background-color: var(--white-color);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.the:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 14px var(--shadow-soft);
 }
 
 .the img {
@@ -84,4 +93,39 @@ header h1 {
     color: var(--text-color);
     font-size: 13.5px;
     line-height: 1.5;
+}
+
+@media (max-width: 820px) {
+    .luoi-ky-quan {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 18px 20px;
+    }
+}
+
+@media (max-width: 540px) {
+    body {
+        padding: 10px;
+    }
+
+    header {
+        padding: 14px 12px;
+    }
+
+    header h1 {
+        font-size: 20px;
+    }
+
+    .dan-nhap {
+        padding: 12px 16px;
+    }
+
+    .luoi-ky-quan {
+        grid-template-columns: 1fr;
+        gap: 14px;
+        padding: 16px;
+    }
+
+    .the img {
+        height: 180px;
+    }
 }
