@@ -31,8 +31,8 @@ body {
 }
 
 .khung-bai {
-    width: 420px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 420px;
     background-color: var(--card-bg);
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
@@ -167,6 +167,7 @@ body {
 
     .nhom-nhap {
         flex: 1 1 80px;
+        min-width: 0;
     }
 
     .nhom-nhap input,
