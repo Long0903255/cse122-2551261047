@@ -7,6 +7,7 @@
     --white-color: #ffffff;
     --text-color: #222222;
     --button-bg: #546e7a;
+    --button-hover: #455a64;
     --page-bg: #f3f4f6;
 }
 
@@ -35,14 +36,14 @@ body {
     background-color: var(--card-bg);
     border-radius: 10px;
     box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
-    padding: 20px;
+    padding: 22px;
 }
 
 .to-lich {
     border: 1px solid var(--border-light);
     background-color: var(--white-color);
     border-radius: 8px;
-    padding: 20px 16px;
+    padding: 24px 16px;
     text-align: center;
     font-family: "Times New Roman", Times, serif;
 }
@@ -50,18 +51,21 @@ body {
 .nam {
     color: var(--red-color);
     font-size: 14px;
+    margin-bottom: 2px;
 }
 
 .thang {
     color: var(--blue-color);
     font-size: 18px;
+    margin-bottom: 8px;
 }
 
 .ngay {
     color: var(--red-color);
     font-size: 52px;
     font-weight: 700;
-    line-height: 1.1;
+    line-height: 1.05;
+    margin-bottom: 6px;
 }
 
 .thu {
@@ -93,7 +97,7 @@ body {
     display: flex;
     flex-direction: column;
     align-items: center;
-    gap: 4px;
+    gap: 5px;
 }
 
 .nhom-nhap label {
@@ -109,6 +113,17 @@ body {
     text-align: center;
     font-size: 14px;
     color: var(--text-color);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.nhom-nhap input#nam {
+    width: 80px;
+}
+
+.nhom-nhap input:focus {
+    outline: none;
+    border-color: var(--blue-color);
+    box-shadow: 0 0 0 2px rgba(21, 101, 192, 0.18);
 }
 
 .nut-in {
@@ -117,8 +132,50 @@ body {
     border: none;
     border-radius: 6px;
     padding: 8px 10px;
-    width: 60px;
+    width: 58px;
     font-size: 14px;
     line-height: 1.25;
     cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.nut-in:hover {
+    background-color: var(--button-hover);
+}
+
+.nut-in:active {
+    transform: translateY(1px);
+}
+
+@media (max-width: 480px) {
+    body {
+        padding: 12px;
+    }
+
+    .khung-bai {
+        padding: 16px;
+    }
+
+    .ngay {
+        font-size: 44px;
+    }
+
+    #form-lich {
+        flex-wrap: wrap;
+        gap: 10px;
+    }
+
+    .nhom-nhap {
+        flex: 1 1 80px;
+    }
+
+    .nhom-nhap input,
+    .nhom-nhap input#nam {
+        width: 100%;
+    }
+
+    .nut-in {
+        width: 100%;
+        padding: 10px;
+    }
 }
