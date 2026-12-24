@@ -2,6 +2,7 @@
     --page-bg: #1e293b;
     --shell-bg: #111827;
     --screen-bg: #022c22;
+    --screen-border: #064e3b;
     --screen-text: #4ade80;
     --btn-num: #25313f;
     --btn-op: #0d6efd;
@@ -26,9 +27,15 @@ body {
     font-family: Arial, Helvetica, sans-serif;
 }
 
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
 .may-tinh {
-    width: 320px;
-    max-width: 100%;
+    width: 100%;
+    max-width: 320px;
     background-color: var(--shell-bg);
     border-radius: 16px;
     padding: 18px;
@@ -37,12 +44,14 @@ body {
 
 .man-hinh {
     background-color: var(--screen-bg);
+    border: 1px solid var(--screen-border);
     color: var(--screen-text);
     font-family: "Courier New", monospace;
     text-align: right;
     border-radius: 10px;
     padding: 14px 16px;
     margin-bottom: 16px;
+    box-shadow: inset 0 2px 8px rgba(0, 0, 0, 0.45);
 }
 
 .phep-tinh {
@@ -78,6 +87,21 @@ body {
     font-size: 18px;
     font-weight: 700;
     cursor: pointer;
+    transition: filter 0.15s ease, transform 0.1s ease;
+    user-select: none;
+}
+
+.luoi-phim button:hover {
+    filter: brightness(1.12);
+}
+
+.luoi-phim button:active {
+    transform: scale(0.97);
+}
+
+.luoi-phim button:focus-visible {
+    outline: 2px solid var(--screen-text);
+    outline-offset: 2px;
 }
 
 .so {
@@ -98,4 +122,27 @@ body {
 
 .rong {
     grid-column: span 2;
+}
+
+@media (max-width: 400px) {
+    body {
+        padding: 12px;
+    }
+
+    .may-tinh {
+        padding: 14px;
+    }
+
+    .ket-qua {
+        font-size: 28px;
+    }
+
+    .luoi-phim {
+        gap: 7px;
+    }
+
+    .luoi-phim button {
+        height: 48px;
+        font-size: 16px;
+    }
 }
