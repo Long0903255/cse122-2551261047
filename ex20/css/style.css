@@ -220,3 +220,10 @@ body {
         text-align: center;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    #anh-mau,
+    .nut {
+        transition: none;
+    }
+}
