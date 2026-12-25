@@ -36,9 +36,16 @@ const taoMucViec = (viec) => {
 
     const oKiem = document.createElement("span");
     oKiem.className = "o-kiem";
+    oKiem.tabIndex = 0;
     oKiem.setAttribute("role", "checkbox");
     oKiem.setAttribute("aria-checked", String(viec.done));
     oKiem.setAttribute("aria-label", `Đánh dấu hoàn thành: ${viec.ten}`);
+    oKiem.addEventListener("keydown", (event) => {
+        if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            doiTrangThai(viec.id);
+        }
+    });
 
     const tenViec = document.createElement("span");
     tenViec.className = "ten-viec";
