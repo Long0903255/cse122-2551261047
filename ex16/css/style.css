@@ -1,1 +1,149 @@
-/* ex16 - Ung dung Quan ly danh sach viec can lam (To-do List) */
+:root {
+    --primary-purple: #6d28d9;
+    --checkbox-border: #a78bfa;
+    --white-color: #ffffff;
+    --page-bg: #f5f3ff;
+    --border-soft: #ede9fe;
+    --input-border: #d1d5db;
+    --text-color: #1f2937;
+    --muted-color: #9ca3af;
+    --footer-color: #6b7280;
+    --delete-bg: #fde2e2;
+    --delete-text: #b91c1c;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.ung-dung {
+    width: 100%;
+    max-width: 600px;
+    background-color: var(--white-color);
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 14px 34px rgba(0, 0, 0, 0.1);
+}
+
+.ung-dung header {
+    background-color: var(--primary-purple);
+    color: var(--white-color);
+    padding: 18px 24px;
+}
+
+.ung-dung header h1 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 4px;
+}
+
+.ung-dung header p {
+    font-size: 13px;
+    opacity: 0.9;
+}
+
+.thanh-nhap {
+    display: flex;
+    gap: 10px;
+    padding: 18px 24px;
+    border-bottom: 1px solid var(--border-soft);
+}
+
+.thanh-nhap input {
+    flex: 1;
+    padding: 10px 14px;
+    border: 1px solid var(--input-border);
+    border-radius: 8px;
+    font-size: 14px;
+    color: var(--text-color);
+}
+
+.nut-them {
+    background-color: var(--primary-purple);
+    color: var(--white-color);
+    border: none;
+    border-radius: 8px;
+    padding: 10px 20px;
+    font-size: 14px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.danh-sach {
+    list-style: none;
+    padding: 4px 24px;
+}
+
+.danh-sach li {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 0;
+    border-bottom: 1px dashed var(--border-soft);
+    cursor: pointer;
+}
+
+.o-kiem {
+    width: 20px;
+    height: 20px;
+    border: 2px solid var(--checkbox-border);
+    border-radius: 5px;
+    flex-shrink: 0;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.ten-viec {
+    flex: 1;
+    font-size: 14.5px;
+    color: var(--text-color);
+    word-break: break-word;
+}
+
+.danh-sach li.done .o-kiem {
+    background-color: var(--primary-purple);
+    border-color: var(--primary-purple);
+}
+
+.danh-sach li.done .ten-viec {
+    text-decoration: line-through;
+    color: var(--muted-color);
+}
+
+.nut-xoa {
+    background-color: var(--delete-bg);
+    color: var(--delete-text);
+    border: none;
+    border-radius: 6px;
+    padding: 5px 12px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.chan-trang {
+    padding: 14px 24px 18px;
+    font-size: 13px;
+    color: var(--footer-color);
+}
