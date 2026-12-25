@@ -1,1 +1,80 @@
-/* ex19 - Trang dia danh Mui Ne - Huyen bi va quyen ru */
+:root {
+    --page-bg: #fffdf8;
+    --white-color: #ffffff;
+    --gold-color: #c9a227;
+    --dashed-border: #e07b00;
+    --highlight-red: #c62828;
+    --text-color: #222222;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 28px 16px;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    font-family: "Times New Roman", Times, serif;
+}
+
+main {
+    width: 100%;
+}
+
+.bai-viet {
+    width: 100%;
+    max-width: 880px;
+    margin: 0 auto;
+    display: grid;
+    grid-template-columns: 300px 1fr;
+    gap: 28px;
+    align-items: start;
+    background-color: var(--white-color);
+    padding: 28px;
+}
+
+.bai-viet img {
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2);
+}
+
+.cot-chu h1 {
+    color: var(--gold-color);
+    font-size: 28px;
+    font-weight: 700;
+    line-height: 1.3;
+    margin-bottom: 16px;
+    text-shadow: 1px 1px 0 var(--white-color), 2px 2px 4px rgba(0, 0, 0, 0.25);
+}
+
+.noi-dung {
+    border: 2px dashed var(--dashed-border);
+    border-radius: 8px;
+    padding: 20px;
+}
+
+.noi-dung p {
+    font-size: 16px;
+    line-height: 1.7;
+    text-align: justify;
+    margin-bottom: 14px;
+}
+
+.noi-dung p:last-child {
+    margin-bottom: 0;
+}
+
+.nhan-do {
+    color: var(--highlight-red);
+    font-weight: 700;
+}
