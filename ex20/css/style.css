@@ -179,3 +179,41 @@ body {
 .fx-alpha {
     filter: opacity(0.4);
 }
+
+@media (max-width: 600px) {
+    body {
+        padding: 16px 12px;
+    }
+
+    .khung-anh {
+        padding: 20px 16px 18px;
+    }
+
+    #anh-mau {
+        max-width: 200px;
+    }
+
+    .chu-nghe-thuat {
+        font-size: 24px;
+    }
+
+    .thanh-nut {
+        gap: 8px;
+    }
+
+    .nut {
+        padding: 7px 12px;
+        font-size: 13px;
+    }
+}
+
+@media (max-width: 400px) {
+    .chu-nghe-thuat {
+        font-size: 21px;
+    }
+
+    .nut {
+        flex: 1 1 calc(50% - 8px);
+        text-align: center;
+    }
+}
