@@ -1,1 +1,125 @@
-/* ex17 - Kiem tra du lieu bieu mau bang JavaScript (Form Validation) */
+:root {
+    --page-bg: #fff7ed;
+    --card-bg: #ffffff;
+    --card-border: #fed7aa;
+    --accent-orange: #c2410c;
+    --text-color: #1f2937;
+    --muted-color: #6b7280;
+    --input-border: #d1d5db;
+    --error-color: #dc2626;
+    --error-bg: #fef2f2;
+    --success-color: #16a34a;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 24px 16px;
+    background-color: var(--page-bg);
+    color: var(--text-color);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+main {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.the-dk {
+    width: 100%;
+    max-width: 560px;
+    background-color: var(--card-bg);
+    border: 1px solid var(--card-border);
+    border-radius: 12px;
+    padding: 28px 30px;
+}
+
+.the-dk h1 {
+    color: var(--accent-orange);
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.mo-ta {
+    color: var(--muted-color);
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.truong {
+    margin-bottom: 16px;
+}
+
+.truong label {
+    display: block;
+    font-size: 14px;
+    font-weight: 700;
+    margin-bottom: 6px;
+    color: var(--text-color);
+}
+
+.truong input {
+    width: 100%;
+    padding: 11px 14px;
+    border: 2px solid var(--input-border);
+    border-radius: 8px;
+    font-size: 14.5px;
+    color: var(--text-color);
+    background-color: var(--card-bg);
+}
+
+.truong input.loi {
+    border: 2px solid var(--error-color);
+    background-color: var(--error-bg);
+}
+
+.truong input.ok {
+    border: 2px solid var(--success-color);
+    background-color: var(--card-bg);
+}
+
+.tb {
+    min-height: 18px;
+    margin-top: 5px;
+    font-size: 13px;
+    font-weight: 600;
+}
+
+.tb.loi {
+    color: var(--error-color);
+}
+
+.tb.ok {
+    color: var(--success-color);
+}
+
+.nut-gui {
+    width: 100%;
+    margin-top: 6px;
+    padding: 12px 16px;
+    border: none;
+    border-radius: 8px;
+    background-color: var(--accent-orange);
+    color: var(--card-bg);
+    font-size: 15px;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+.tb-tong {
+    min-height: 20px;
+    margin-top: 12px;
+    font-size: 14px;
+    font-weight: 600;
+    text-align: center;
+}
