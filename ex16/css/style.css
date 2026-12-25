@@ -1,14 +1,17 @@
 :root {
     --primary-purple: #6d28d9;
+    --primary-hover: #5b21b6;
     --checkbox-border: #a78bfa;
     --white-color: #ffffff;
     --page-bg: #f5f3ff;
+    --row-hover: #faf5ff;
     --border-soft: #ede9fe;
     --input-border: #d1d5db;
     --text-color: #1f2937;
     --muted-color: #9ca3af;
     --footer-color: #6b7280;
     --delete-bg: #fde2e2;
+    --delete-hover: #fecaca;
     --delete-text: #b91c1c;
 }
 
@@ -58,7 +61,8 @@ main {
 
 .ung-dung header p {
     font-size: 13px;
-    opacity: 0.9;
+    opacity: 0.92;
+    line-height: 1.4;
 }
 
 .thanh-nhap {
@@ -70,11 +74,19 @@ main {
 
 .thanh-nhap input {
     flex: 1;
+    min-width: 0;
     padding: 10px 14px;
     border: 1px solid var(--input-border);
     border-radius: 8px;
     font-size: 14px;
     color: var(--text-color);
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.thanh-nhap input:focus {
+    outline: none;
+    border-color: var(--primary-purple);
+    box-shadow: 0 0 0 3px rgba(109, 40, 217, 0.16);
 }
 
 .nut-them {
@@ -86,6 +98,22 @@ main {
     font-size: 14px;
     font-weight: 700;
     cursor: pointer;
+    flex-shrink: 0;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.nut-them:hover {
+    background-color: var(--primary-hover);
+}
+
+.nut-them:active {
+    transform: translateY(1px);
+}
+
+.nut-them:focus-visible,
+.nut-xoa:focus-visible {
+    outline: 2px solid var(--primary-purple);
+    outline-offset: 2px;
 }
 
 .danh-sach {
@@ -97,9 +125,26 @@ main {
     display: flex;
     align-items: center;
     gap: 12px;
-    padding: 14px 0;
+    padding: 14px 6px;
     border-bottom: 1px dashed var(--border-soft);
     cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.15s ease;
+}
+
+.danh-sach li:hover {
+    background-color: var(--row-hover);
+}
+
+.danh-sach li.trong {
+    justify-content: center;
+    color: var(--muted-color);
+    font-style: italic;
+    cursor: default;
+}
+
+.danh-sach li.trong:hover {
+    background-color: transparent;
 }
 
 .o-kiem {
@@ -111,13 +156,16 @@ main {
     display: inline-flex;
     align-items: center;
     justify-content: center;
+    transition: background-color 0.2s ease, border-color 0.2s ease;
 }
 
 .ten-viec {
     flex: 1;
     font-size: 14.5px;
+    line-height: 1.4;
     color: var(--text-color);
     word-break: break-word;
+    transition: color 0.2s ease;
 }
 
 .danh-sach li.done .o-kiem {
@@ -140,10 +188,51 @@ main {
     font-weight: 600;
     cursor: pointer;
     flex-shrink: 0;
+    transition: background-color 0.15s ease;
+}
+
+.nut-xoa:hover {
+    background-color: var(--delete-hover);
 }
 
 .chan-trang {
     padding: 14px 24px 18px;
     font-size: 13px;
     color: var(--footer-color);
+}
+
+@media (max-width: 520px) {
+    body {
+        padding: 12px;
+    }
+
+    .ung-dung header {
+        padding: 16px 18px;
+    }
+
+    .ung-dung header h1 {
+        font-size: 19px;
+    }
+
+    .thanh-nhap {
+        padding: 14px 18px;
+    }
+
+    .danh-sach {
+        padding: 4px 14px;
+    }
+
+    .chan-trang {
+        padding: 12px 18px 16px;
+    }
+}
+
+@media (max-width: 380px) {
+    .thanh-nhap {
+        flex-direction: column;
+    }
+
+    .nut-them {
+        width: 100%;
+    }
 }
