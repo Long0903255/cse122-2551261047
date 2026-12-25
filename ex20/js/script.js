@@ -34,9 +34,20 @@ const apDungHieuUng = (nutChon) => {
     anhMau.classList.add(tenHieuUng);
 
     danhSachNut.forEach((nut) => {
-        nut.classList.toggle("dang-chon", nut === nutChon);
+        const dangChon = nut === nutChon;
+        nut.classList.toggle("dang-chon", dangChon);
+        nut.setAttribute("aria-pressed", String(dangChon));
     });
 };
+
+const khoiTaoMacDinh = () => {
+    const nutMacDinh = thanhNut.querySelector('.nut[data-hieu-ung="fx-gray"]') || danhSachNut[0];
+    if (nutMacDinh) {
+        apDungHieuUng(nutMacDinh);
+    }
+};
+
+khoiTaoMacDinh();
 
 thanhNut.addEventListener("click", (event) => {
     const nutChon = event.target.closest(".nut");
