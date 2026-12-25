@@ -40,3 +40,36 @@ body {
     align-items: center;
     gap: 20px;
 }
+
+.khung-anh {
+    width: 100%;
+    max-width: 560px;
+    background-color: var(--panel-bg);
+    border: 1px solid var(--panel-border);
+    border-radius: 12px;
+    padding: 28px 24px 22px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+#anh-mau {
+    max-width: 240px;
+    width: 100%;
+    height: auto;
+    display: block;
+    border-radius: 8px;
+}
+
+.chu-nghe-thuat {
+    font-family: "Times New Roman", Times, serif;
+    font-size: 28px;
+    font-style: italic;
+    font-weight: 700;
+    letter-spacing: 0.5px;
+    background: linear-gradient(135deg, var(--gold-start), var(--gold-mid), var(--gold-end));
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
