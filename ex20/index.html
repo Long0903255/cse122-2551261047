@@ -8,6 +8,38 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
+    <svg class="svg-loc" aria-hidden="true" focusable="false">
+        <defs>
+            <filter id="song">
+                <feTurbulence type="turbulence" baseFrequency="0.03 0.08" numOctaves="2" result="nhieu"></feTurbulence>
+                <feDisplacementMap in="SourceGraphic" in2="nhieu" scale="12" xChannelSelector="R" yChannelSelector="G"></feDisplacementMap>
+            </filter>
+        </defs>
+    </svg>
+
+    <main class="phong-thi-nghiem">
+        <div class="khung-anh">
+            <img id="anh-mau" class="fx-gray" src="images/hoahong.gif" alt="Hoa hồng">
+            <p class="chu-nghe-thuat">Special For You</p>
+        </div>
+
+        <div class="thanh-nut" id="thanh-nut" role="group" aria-label="Danh sách 13 hiệu ứng hình ảnh">
+            <button type="button" class="nut dang-chon" data-hieu-ung="fx-gray" aria-pressed="true">Gray</button>
+            <button type="button" class="nut" data-hieu-ung="fx-xray" aria-pressed="false">Xray</button>
+            <button type="button" class="nut" data-hieu-ung="fx-invert" aria-pressed="false">Invert</button>
+            <button type="button" class="nut" data-hieu-ung="fx-fliph" aria-pressed="false">FlipH</button>
+            <button type="button" class="nut" data-hieu-ung="fx-flipv" aria-pressed="false">FlipV</button>
+            <button type="button" class="nut" data-hieu-ung="fx-glow" aria-pressed="false">Glow</button>
+            <button type="button" class="nut" data-hieu-ung="fx-shadow" aria-pressed="false">Shadow</button>
+            <button type="button" class="nut" data-hieu-ung="fx-bold-shadow" aria-pressed="false">Bold Shadow</button>
+            <button type="button" class="nut" data-hieu-ung="fx-drop-shadow" aria-pressed="false">DropShadow</button>
+            <button type="button" class="nut" data-hieu-ung="fx-blur" aria-pressed="false">Blur</button>
+            <button type="button" class="nut" data-hieu-ung="fx-wave" aria-pressed="false">Wave</button>
+            <button type="button" class="nut" data-hieu-ung="fx-mask" aria-pressed="false">Mask</button>
+            <button type="button" class="nut" data-hieu-ung="fx-alpha" aria-pressed="false">Alpha</button>
+        </div>
+    </main>
+
     <script src="js/script.js"></script>
 </body>
 </html>
