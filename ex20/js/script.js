@@ -56,3 +56,22 @@ thanhNut.addEventListener("click", (event) => {
     }
     apDungHieuUng(nutChon);
 });
+
+thanhNut.addEventListener("keydown", (event) => {
+    if (event.key !== "ArrowRight" && event.key !== "ArrowLeft") {
+        return;
+    }
+
+    const viTriHienTai = danhSachNut.indexOf(document.activeElement);
+    if (viTriHienTai === -1) {
+        return;
+    }
+
+    event.preventDefault();
+    const buoc = event.key === "ArrowRight" ? 1 : -1;
+    const viTriMoi = (viTriHienTai + buoc + danhSachNut.length) % danhSachNut.length;
+    const nutMoi = danhSachNut[viTriMoi];
+
+    nutMoi.focus();
+    apDungHieuUng(nutMoi);
+});
