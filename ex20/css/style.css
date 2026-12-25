@@ -134,3 +134,20 @@ body {
 .fx-drop-shadow {
     filter: drop-shadow(12px 14px 12px rgba(0, 0, 0, 0.85));
 }
+
+.fx-blur {
+    filter: blur(3px);
+}
+
+.fx-wave {
+    filter: url(#song);
+    transform: skewX(6deg);
+}
+
+.fx-mask {
+    filter: contrast(1.8) brightness(0.85);
+}
+
+.fx-alpha {
+    filter: opacity(0.4);
+}
