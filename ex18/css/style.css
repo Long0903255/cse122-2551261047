@@ -5,6 +5,7 @@
     --primary-green: #2e7d32;
     --box-bg: #f4fbf4;
     --text-color: #222222;
+    --shadow-soft: rgba(0, 0, 0, 0.08);
 }
 
 * {
@@ -24,7 +25,9 @@ body {
     max-width: 860px;
     margin: 0 auto;
     background-color: var(--white-color);
+    border-radius: 10px;
     padding: 28px 32px;
+    box-shadow: 0 8px 24px var(--shadow-soft);
 }
 
 h1 {
@@ -73,9 +76,11 @@ h1 span {
 .hinh-minh-hoa img {
     width: 100%;
     height: auto;
+    max-height: 260px;
     display: block;
     border-radius: 8px;
     object-fit: cover;
+    box-shadow: 0 6px 16px var(--shadow-soft);
 }
 
 .hop-phu {
@@ -104,4 +109,41 @@ h1 span {
 .hop-phu li {
     break-inside: avoid;
     margin-bottom: 4px;
+}
+
+@media (max-width: 700px) {
+    .khung-bai {
+        padding: 22px 20px;
+    }
+
+    .cot-bai {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .hinh-minh-hoa img {
+        max-height: 280px;
+    }
+}
+
+@media (max-width: 540px) {
+    body {
+        padding: 12px;
+    }
+
+    .khung-bai {
+        padding: 18px 16px;
+    }
+
+    h1 {
+        font-size: 26px;
+    }
+
+    .hop-phu {
+        padding: 14px 16px;
+    }
+
+    .hop-phu ul {
+        columns: 1;
+    }
 }
