@@ -1,5 +1,6 @@
 const anhMau = document.getElementById("anh-mau");
 const thanhNut = document.getElementById("thanh-nut");
+const trangThaiLoc = document.getElementById("trang-thai-loc");
 const danhSachNut = Array.from(thanhNut.querySelectorAll(".nut"));
 
 const DANH_SACH_HIEU_UNG = [
@@ -38,6 +39,10 @@ const apDungHieuUng = (nutChon) => {
         nut.classList.toggle("dang-chon", dangChon);
         nut.setAttribute("aria-pressed", String(dangChon));
     });
+
+    if (trangThaiLoc) {
+        trangThaiLoc.textContent = `Đang áp dụng hiệu ứng: ${nutChon.textContent.trim()}`;
+    }
 };
 
 const khoiTaoMacDinh = () => {
