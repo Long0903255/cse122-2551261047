@@ -23,3 +23,25 @@ const xoaHieuUngCu = () => {
         anhMau.classList.remove(tenLop);
     });
 };
+
+const apDungHieuUng = (nutChon) => {
+    const tenHieuUng = nutChon.dataset.hieuUng;
+    if (!tenHieuUng || !DANH_SACH_HIEU_UNG.includes(tenHieuUng)) {
+        return;
+    }
+
+    xoaHieuUngCu();
+    anhMau.classList.add(tenHieuUng);
+
+    danhSachNut.forEach((nut) => {
+        nut.classList.toggle("dang-chon", nut === nutChon);
+    });
+};
+
+thanhNut.addEventListener("click", (event) => {
+    const nutChon = event.target.closest(".nut");
+    if (!nutChon) {
+        return;
+    }
+    apDungHieuUng(nutChon);
+});
