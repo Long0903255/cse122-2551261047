@@ -98,3 +98,23 @@ body {
     border-color: var(--active-blue);
     color: var(--white-color);
 }
+
+.fx-gray {
+    filter: grayscale(1);
+}
+
+.fx-xray {
+    filter: invert(1) grayscale(1);
+}
+
+.fx-invert {
+    filter: invert(1);
+}
+
+.fx-fliph {
+    transform: scaleX(-1);
+}
+
+.fx-flipv {
+    transform: scaleY(-1);
+}
