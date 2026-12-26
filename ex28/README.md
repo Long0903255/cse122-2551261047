@@ -34,3 +34,26 @@ ex28/
 1. Mở thư mục `ex28` bằng **Visual Studio Code** (cần kết nối Internet để tải Bootstrap 6 CDN).
 2. Mở `ex28/index.html` bằng **Live Server** hoặc trực tiếp trên trình duyệt web.
 3. Thử bấm nút `<` / `>`, các chấm chỉ mục trên trình chiếu ảnh và chuyển đổi qua lại giữa 3 tab **Giới thiệu**, **Lịch trình**, **Chi phí**.
+
+## 5. Kết quả thực hiện
+
+- Hoàn thiện bộ trình chiếu ảnh `#trinh` (`.carousel.carousel-overlay.slide.rounded.overflow-hidden.shadow`) nằm trong `.container` rộng tối đa `900px`, chiều cao ảnh đồng nhất `360px` (`object-fit: cover`).
+- Tái tạo hộp chú thích tối mờ 50% (`.bg-black.bg-opacity-50.fg-white.rounded.px-7.py-3`) căn giữa phía trên thanh chấm chỉ mục cho 3 slide (*Vịnh Hạ Long*, *Hang Sơn Đoòng*, *Thác Bản Giốc*) cùng hàng điều khiển `.carousel-overlay-controls` (nút Trước/Tiếp và 3 chấm chỉ mục).
+- Xây dựng thanh chuyển đổi 3 tab `.nav.nav-pills` căn giữa dưới Carousel (*Giới thiệu*, *Lịch trình*, *Chi phí*) gắn `data-bs-toggle="tab"` liên kết tới 3 khung `.tab-pane` (`#t1`, `#t2`, `#t3`) trong `.tab-content.bg-body.border.p-7.mt-5.rounded.shadow-sm`.
+- Responsive tự co chiều cao ảnh xuống `280px` trên tablet và `230px` trên điện thoại để bố cục cân đối, không che nút điều khiển.
+
+### Ảnh kết quả
+
+![Ảnh kết quả](images/avatar.jpg)
+
+## 6. Thông tin sinh viên
+
+- Họ và tên: Nguyễn Thành Long
+- Mã sinh viên: 2551261047
+- Lớp: 67TTNT2
+- Môn học: Web Programming
+
+## 7. Ghi chú
+
+- Bài tập áp dụng hoàn toàn chuẩn Bootstrap 6 mới (`data-bs-autoplay="true"`, `.carousel-overlay-controls`, `.carousel-icon-prev` / `.carousel-icon-next`, không dùng `.carousel-caption` và `.fade`).
+- Các ảnh `1-vinh-ha-long.jpg` và `3-thac-ban-gioc.jpg` được sưu tầm từ nguồn mở **Wikimedia Commons** (giấy phép Creative Commons); ảnh `2-son-doong.jpg` là ảnh tư liệu danh thắng Việt Nam lưu cục bộ trong `images/`.
