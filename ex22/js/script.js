@@ -8,3 +8,10 @@ const apDungCheDo = (laToi) => {
         ? "Đây là giao diện ở chế độ TỐI (đang bật)."
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
 };
+
+const chuyenCheDo = () => {
+    const dangToi = document.body.classList.contains("toi");
+    apDungCheDo(!dangToi);
+};
+
+nutCheDo.addEventListener("click", chuyenCheDo);
