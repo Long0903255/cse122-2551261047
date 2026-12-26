@@ -5,6 +5,7 @@
     --white-color: #ffffff;
     --focus-color: #2563eb;
     --card-shadow: rgba(15, 23, 42, 0.14);
+    --card-shadow-hover: rgba(15, 23, 42, 0.24);
     --overlay-dark: rgba(0, 0, 0, 0.75);
 }
 
@@ -57,6 +58,12 @@ body {
     overflow: hidden;
     box-shadow: 0 8px 20px var(--card-shadow);
     cursor: pointer;
+    transition: box-shadow 0.3s ease;
+}
+
+.o-anh:hover,
+.o-anh:focus-visible {
+    box-shadow: 0 14px 28px var(--card-shadow-hover);
 }
 
 .o-anh:focus-visible {
@@ -71,6 +78,7 @@ body {
     display: block;
     transform: scale(1.02);
     transition: transform 0.4s ease;
+    will-change: transform;
 }
 
 .o-anh:hover img,
@@ -131,8 +139,12 @@ body {
 }
 
 @media (prefers-reduced-motion: reduce) {
+    .o-anh,
     .o-anh img {
         transition: none;
+    }
+
+    .o-anh img {
         transform: none;
     }
 
