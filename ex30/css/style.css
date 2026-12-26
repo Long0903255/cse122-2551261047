@@ -68,3 +68,23 @@ html {
     outline: 2px solid var(--focus-outline);
     outline-offset: 2px;
 }
+
+@media (max-width: 767.98px) {
+    .sidebar {
+        width: 100%;
+    }
+
+    .sidebar .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 0.4rem;
+    }
+
+    .sidebar .nav-item {
+        flex: 1 1 auto;
+    }
+
+    .sidebar .nav-link {
+        justify-content: center;
+    }
+}
