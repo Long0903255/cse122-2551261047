@@ -47,3 +47,9 @@ body {
 .dialog-body {
     line-height: 1.65;
 }
+
+.btn-solid:focus-visible,
+.accordion-header:focus-visible {
+    outline: 2px solid var(--focus-outline);
+    outline-offset: 2px;
+}
