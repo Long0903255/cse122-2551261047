@@ -37,3 +37,26 @@ ex25/
 1. Mở thư mục `ex25` bằng **Visual Studio Code** (cần kết nối Internet để tải Bootstrap 6 qua CDN).
 2. Nhấp chuột phải vào `index.html` và chọn **Open with Live Server**, hoặc mở trực tiếp tệp `ex25/index.html` bằng trình duyệt web.
 3. Thu hẹp cửa sổ trình duyệt xuống `< 1024px` để thấy nút menu hamburger bật Drawer từ bên phải, và `< 768px` để kiểm tra 3 thẻ địa danh xếp thành 1 cột.
+
+## 5. Kết quả thực hiện
+
+- Xây dựng thanh điều hướng `.navbar.lg:navbar-expand.bg-primary` với `data-bs-theme="dark"`, thương hiệu **CSE.TLU Travel** bên trái, cụm menu `Trang chủ`, `Điểm đến`, `Liên hệ` căn phải bằng `ms-auto` trên màn hình `>= 1024px` và tự động chuyển thành `<dialog class="drawer drawer-end" id="menu">` mở bằng nút hamburger trên màn hình nhỏ hơn.
+- Tạo khối Hero Banner `.p-7.mb-7.bg-white.rounded-5.shadow-sm` với tiêu đề `.fs-3xl.fw-bold` (*Khám phá Việt Nam*) và mô tả `.fg-3.mb-0`.
+- Bố trí 3 thẻ địa danh (**Vịnh Hạ Long**, **Thác Bản Giốc**, **Đỉnh Fansipan**) trong `.row.g-7` với `.md:col-4` (3 cột từ `>= 768px`, 1 cột dưới `768px`), chiều cao thẻ bằng nhau (`.card.h-100.shadow-sm`), ảnh `.card-img-top` cao đồng nhất `180px` (`object-fit: cover`) và nút viền xanh `.btn-outline.theme-primary.btn-sm`.
+- Chân trang `.bg-black.fg-white.text-center.py-5.mt-7` hiển thị `© 2026 CSE.TLU - Bootstrap 6`.
+
+### Ảnh kết quả
+
+![Ảnh kết quả](images/avatar.jpg)
+
+## 6. Thông tin sinh viên
+
+- Họ và tên: Nguyễn Thành Long
+- Mã sinh viên: 2551261047
+- Lớp: 67TTNT2
+- Môn học: Web Programming
+
+## 7. Ghi chú
+
+- Tệp JavaScript của Bootstrap 6 được nạp dạng `<script type="module">` để thành phần Drawer hoạt động đúng chuẩn.
+- Ba ảnh địa danh (`1-vinh-ha-long.jpg`, `3-thac-ban-gioc.jpg`, `4-fansipan.jpg`) được sưu tầm từ nguồn mở **Wikimedia Commons** (giấy phép Creative Commons) và lưu cục bộ trong `images/`.
