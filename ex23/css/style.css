@@ -50,3 +50,11 @@ body {
     max-width: 1000px;
     margin: 0 auto;
 }
+
+.o-anh {
+    position: relative;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 8px 20px var(--card-shadow);
+    cursor: pointer;
+}
