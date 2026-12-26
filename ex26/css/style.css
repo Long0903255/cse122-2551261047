@@ -1,1 +1,16 @@
-/* Bài 26: Form đăng ký CLB Lập trình Web với Bootstrap 6 */
+:root {
+    --card-max-width: 720px;
+    --card-radius: 12px;
+    --focus-ring: rgba(25, 135, 84, 0.25);
+    --transition-speed: 0.2s;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.club-card {
+    max-width: var(--card-max-width);
+    border-radius: var(--card-radius);
+    overflow: hidden;
+}
