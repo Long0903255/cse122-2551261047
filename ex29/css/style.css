@@ -78,3 +78,10 @@ body {
         gap: 0.2rem;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .table tbody tr,
+    .page-link {
+        transition: none;
+    }
+}
