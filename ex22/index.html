@@ -11,7 +11,14 @@
     <main class="khung-trang">
         <header class="thanh-dau">
             <h1>Chế độ Tối / Sáng</h1>
-            <button type="button" class="cong-gat" id="nut-che-do"></button>
+            <button
+                type="button"
+                class="cong-gat"
+                id="nut-che-do"
+                role="switch"
+                aria-checked="true"
+                aria-label="Bật hoặc tắt chế độ tối"
+            ></button>
         </header>
 
         <section class="danh-sach-the" aria-label="Nguyên lý hoạt động chế độ Sáng và Tối">
@@ -32,7 +39,7 @@
         </section>
 
         <footer class="chan-trang">
-            <p class="trang-thai" id="trang-thai">Đây là giao diện ở chế độ TỐI (đang bật).</p>
+            <p class="trang-thai" id="trang-thai" aria-live="polite">Đây là giao diện ở chế độ TỐI (đang bật).</p>
         </footer>
     </main>
 
