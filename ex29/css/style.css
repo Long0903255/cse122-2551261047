@@ -29,3 +29,9 @@ body {
 .table tbody td:nth-child(5) {
     font-variant-numeric: tabular-nums;
 }
+
+.table .badge {
+    min-width: 56px;
+    padding: 0.35em 0.7em;
+    border-radius: 999px;
+}
