@@ -91,3 +91,18 @@ body {
     background: linear-gradient(transparent, var(--overlay-dark));
     pointer-events: none;
 }
+
+@media (max-width: 820px) {
+    body {
+        padding: 24px 16px;
+    }
+
+    .luoi-anh {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+
+    .o-anh img {
+        height: 190px;
+    }
+}
