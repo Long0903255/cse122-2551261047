@@ -1,1 +1,53 @@
-/* Bài 24: Bảng giá dịch vụ 3 gói chuyên nghiệp (Pricing Table) */
+:root {
+    --page-bg: #f4f6fb;
+    --card-bg: #ffffff;
+    --border-color: #e2e8f0;
+    --primary-color: #4f46e5;
+    --primary-hover: #4338ca;
+    --badge-bg: #eef2ff;
+    --badge-color: #4338ca;
+    --title-color: #1e293b;
+    --text-color: #475569;
+    --muted-color: #64748b;
+    --btn-bg: #f1f5f9;
+    --btn-hover: #e2e8f0;
+    --white-color: #ffffff;
+    --card-shadow: rgba(15, 23, 42, 0.06);
+    --hot-shadow: rgba(79, 70, 229, 0.22);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--page-bg);
+    color: var(--title-color);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 44px 20px;
+}
+
+.pricing-wrapper {
+    max-width: 980px;
+    margin: 0 auto;
+}
+
+.pricing-header {
+    text-align: center;
+    margin-bottom: 36px;
+}
+
+.pricing-header h1 {
+    font-size: 28px;
+    font-weight: 700;
+    color: var(--title-color);
+    margin-bottom: 8px;
+}
+
+.pricing-header p {
+    font-size: 14px;
+    color: var(--muted-color);
+}
