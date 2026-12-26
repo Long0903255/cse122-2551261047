@@ -18,5 +18,14 @@ if (frmClb) {
             hideResult();
             return;
         }
+
+        const hoTen = hoTenInput.value.trim();
+        const maSv = maSvInput.value.trim();
+        const lop = lopSelect.value;
+        const selectedSkill = frmClb.querySelector('input[name="kn"]:checked');
+        const kyNang = selectedSkill ? selectedSkill.value : '';
+
+        ketQuaBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
+        ketQuaBox.classList.remove('d-none');
     });
 }
