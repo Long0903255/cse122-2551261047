@@ -12,3 +12,8 @@ body {
 .container {
     max-width: var(--page-max-width);
 }
+
+.carousel-item img {
+    height: var(--slide-height);
+    object-fit: cover;
+}
