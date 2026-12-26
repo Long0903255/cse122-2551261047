@@ -35,3 +35,12 @@ body {
     padding: 0.35em 0.7em;
     border-radius: 999px;
 }
+
+.page-link {
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+.page-link:focus-visible {
+    outline: 2px solid var(--focus-outline);
+    outline-offset: 2px;
+}
