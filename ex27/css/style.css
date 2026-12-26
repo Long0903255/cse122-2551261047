@@ -1,1 +1,17 @@
-/* Bài 27: Trang sản phẩm du lịch với Card, Modal & Accordion (Bootstrap 6) */
+:root {
+    --card-img-height: 175px;
+    --card-hover-shadow: rgba(15, 23, 42, 0.14);
+    --transition-speed: 0.25s;
+    --focus-outline: #dc3545;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.card-img-top {
+    width: 100%;
+    height: var(--card-img-height);
+    object-fit: cover;
+    display: block;
+}
