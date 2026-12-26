@@ -99,6 +99,7 @@ body {
 
 main {
     grid-area: main;
+    min-width: 0;
     background-color: var(--white-color);
     padding: 20px 24px;
 }
@@ -237,5 +238,12 @@ main h2 {
     .quang-cao {
         flex-wrap: wrap;
         padding: 14px 16px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .menu-doc a,
+    .hop-vang a {
+        transition: none;
     }
 }
