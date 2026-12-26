@@ -58,3 +58,13 @@ body {
     outline: 2px solid var(--focus-outline);
     outline-offset: 2px;
 }
+
+@media (max-width: 767.98px) {
+    :root {
+        --slide-height: 280px;
+    }
+
+    .carousel-item > div {
+        padding: 0.5rem 1rem;
+    }
+}
