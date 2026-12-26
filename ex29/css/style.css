@@ -1,1 +1,16 @@
-/* Bài 29: Bảng dữ liệu sinh viên & Phân trang (Bootstrap 6) */
+:root {
+    --table-card-max-width: 960px;
+    --card-radius: 12px;
+    --focus-outline: #0d6efd;
+    --transition-speed: 0.2s;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.card {
+    max-width: var(--table-card-max-width);
+    margin: 0 auto;
+    border-radius: var(--card-radius);
+}
