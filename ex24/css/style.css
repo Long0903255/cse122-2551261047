@@ -70,6 +70,12 @@ body {
     box-shadow: 0 6px 20px var(--card-shadow);
 }
 
+.plan.hot {
+    border: 2px solid var(--primary-color);
+    transform: translateY(-10px);
+    box-shadow: 0 18px 40px var(--hot-shadow);
+}
+
 .tag {
     display: inline-block;
     align-self: center;
