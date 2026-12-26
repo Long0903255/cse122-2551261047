@@ -187,3 +187,25 @@ main h2 {
     border: 1px solid var(--panel-border);
     box-shadow: 0 3px 10px var(--shadow-soft);
 }
+
+@media (max-width: 860px) {
+    .khung-4-vung {
+        grid-template-columns: 200px 1fr;
+        grid-template-rows: auto 1fr auto;
+        grid-template-areas:
+            "banner banner"
+            "menu main"
+            "qc qc";
+    }
+
+    .quang-cao {
+        border-left: none;
+        border-top: 1px solid var(--panel-border);
+        flex-direction: row;
+        justify-content: center;
+    }
+
+    .quang-cao img {
+        max-width: 180px;
+    }
+}
