@@ -162,3 +162,19 @@ body {
     outline: 3px solid var(--primary-color);
     outline-offset: 2px;
 }
+
+@media (max-width: 768px) {
+    .plans {
+        grid-template-columns: 1fr;
+        max-width: 440px;
+        margin: 0 auto;
+    }
+
+    .plan.hot {
+        transform: none;
+    }
+
+    .plan.hot:hover {
+        transform: translateY(-4px);
+    }
+}
