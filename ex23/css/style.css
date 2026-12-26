@@ -106,3 +106,39 @@ body {
         height: 190px;
     }
 }
+
+@media (max-width: 540px) {
+    body {
+        padding: 20px 14px;
+    }
+
+    .dau-trang {
+        margin-bottom: 18px;
+    }
+
+    .dau-trang h1 {
+        font-size: 20px;
+    }
+
+    .luoi-anh {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .o-anh img {
+        height: 210px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .o-anh img {
+        transition: none;
+        transform: none;
+    }
+
+    .o-anh:hover img,
+    .o-anh:focus img,
+    .o-anh:focus-visible img {
+        transform: none;
+    }
+}
