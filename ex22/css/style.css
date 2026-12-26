@@ -84,6 +84,15 @@ body.toi .cong-gat::after {
     transform: translateX(32px);
 }
 
+.cong-gat:hover {
+    filter: brightness(1.06);
+}
+
+.cong-gat:focus-visible {
+    outline: 2px solid var(--nhan);
+    outline-offset: 3px;
+}
+
 .danh-sach-the {
     display: flex;
     flex-direction: column;
@@ -96,6 +105,11 @@ body.toi .cong-gat::after {
     border-radius: 10px;
     padding: 18px 20px;
     transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
+}
+
+.the:hover {
+    border-color: var(--nhan);
+    transform: translateY(-1px);
 }
 
 .the h2 {
