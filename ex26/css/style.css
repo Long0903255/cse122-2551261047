@@ -47,3 +47,25 @@ body {
 textarea.form-control {
     resize: vertical;
 }
+
+@media (max-width: 575.98px) {
+    body.py-7 {
+        padding-top: 1rem;
+        padding-bottom: 1rem;
+    }
+
+    .club-card .card-body {
+        padding: 1.15rem;
+    }
+
+    .club-card .text-end {
+        display: flex;
+        flex-direction: column-reverse;
+        gap: 0.6rem;
+    }
+
+    .club-card .text-end .btn-solid {
+        width: 100%;
+        margin-right: 0;
+    }
+}
