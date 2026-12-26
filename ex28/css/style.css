@@ -24,6 +24,23 @@ body {
     backdrop-filter: blur(2px);
 }
 
+.carousel-item > div h5 {
+    font-size: 1.05rem;
+    font-weight: 700;
+}
+
+.carousel-item > div p {
+    font-size: 0.9rem;
+}
+
+.carousel-overlay-controls .btn-icon {
+    transition: transform 0.2s ease;
+}
+
+.carousel-overlay-controls .btn-icon:hover {
+    transform: scale(1.06);
+}
+
 .tab-content {
     line-height: 1.65;
 }
