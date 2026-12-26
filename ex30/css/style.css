@@ -12,6 +12,21 @@
     flex: 0 0 auto;
 }
 
+.sidebar .border-bottom {
+    border-color: rgba(255, 255, 255, 0.16);
+}
+
+.sidebar .nav-link {
+    padding: 0.55rem 0.85rem;
+    border-radius: 6px;
+    transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
+}
+
+.sidebar .nav-link:not(.active):hover {
+    background-color: var(--sidebar-hover-bg);
+    color: #ffffff;
+}
+
 .progress {
     --bs-progress-height: var(--progress-height);
 }
