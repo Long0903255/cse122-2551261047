@@ -43,3 +43,11 @@ main {
 .card-text {
     line-height: 1.55;
 }
+
+.nav-link:focus-visible,
+.navbar-brand:focus-visible,
+.navbar-toggler:focus-visible,
+.btn-outline:focus-visible {
+    outline: 2px solid var(--focus-outline);
+    outline-offset: 2px;
+}
