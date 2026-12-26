@@ -25,3 +25,17 @@ body {
 .form-field input.check + label {
     cursor: pointer;
 }
+
+.club-card .btn-solid {
+    transition: transform var(--transition-speed) ease, filter var(--transition-speed) ease;
+}
+
+.club-card .btn-solid:active {
+    transform: translateY(1px);
+}
+
+#ketQua {
+    font-weight: 500;
+    line-height: 1.5;
+    word-break: break-word;
+}
