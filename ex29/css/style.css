@@ -44,6 +44,12 @@ body {
     border-radius: 999px;
 }
 
+.badge-lg {
+    padding: 0.45em 0.9em;
+    border-radius: 999px;
+    font-weight: 600;
+}
+
 .page-link {
     transition: background-color var(--transition-speed) ease, color var(--transition-speed) ease;
 }
