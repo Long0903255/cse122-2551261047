@@ -1,1 +1,17 @@
-/* Bài 30: Bảng điều khiển quản trị Admin Dashboard (Bootstrap 6) */
+:root {
+    --sidebar-width: 230px;
+    --progress-height: 6px;
+    --card-hover-shadow: rgba(15, 23, 42, 0.08);
+    --sidebar-hover-bg: rgba(255, 255, 255, 0.1);
+    --focus-outline: #0d6efd;
+    --transition-speed: 0.2s;
+}
+
+.sidebar {
+    width: var(--sidebar-width);
+    flex: 0 0 auto;
+}
+
+.progress {
+    --bs-progress-height: var(--progress-height);
+}
