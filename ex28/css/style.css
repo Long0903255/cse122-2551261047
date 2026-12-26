@@ -88,3 +88,13 @@ body {
         padding: 1rem;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .carousel-overlay-controls .btn-icon {
+        transition: none;
+    }
+
+    .carousel-overlay-controls .btn-icon:hover {
+        transform: none;
+    }
+}
