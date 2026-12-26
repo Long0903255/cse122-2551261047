@@ -35,3 +35,48 @@ body {
     flex-direction: column;
     gap: 18px;
 }
+
+.thanh-dau {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 6px;
+}
+
+.thanh-dau h1 {
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.cong-gat {
+    position: relative;
+    width: 64px;
+    height: 32px;
+    border-radius: 999px;
+    border: 1px solid var(--vien);
+    background-color: var(--vien);
+    cursor: pointer;
+    flex-shrink: 0;
+}
+
+.cong-gat::after {
+    content: "";
+    position: absolute;
+    top: 3px;
+    left: 3px;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    background-color: #ffffff;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+}
+
+body.toi .cong-gat {
+    background-color: var(--nhan);
+    border-color: var(--nhan);
+}
+
+body.toi .cong-gat::after {
+    transform: translateX(32px);
+}
