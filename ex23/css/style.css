@@ -1,1 +1,44 @@
-/* ex23 - Thu vien anh nghe thuat voi hieu ung Hover Zoom */
+:root {
+    --page-bg: #f8fafc;
+    --title-color: #0f172a;
+    --muted-color: #64748b;
+    --white-color: #ffffff;
+    --focus-color: #2563eb;
+    --card-shadow: rgba(15, 23, 42, 0.14);
+    --overlay-dark: rgba(0, 0, 0, 0.75);
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    min-height: 100vh;
+    background-color: var(--page-bg);
+    color: var(--title-color);
+    font-family: Arial, Helvetica, sans-serif;
+    padding: 32px 20px;
+}
+
+.khung-thu-vien {
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.dau-trang {
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+.dau-trang h1 {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.dau-trang p {
+    font-size: 14px;
+    color: var(--muted-color);
+}
