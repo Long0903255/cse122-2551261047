@@ -18,17 +18,17 @@
                 <form id="frmClb" class="row g-5" data-bs-validate>
                     <div class="md:col-6 form-field">
                         <label for="hoTen" class="form-label fw-semibold">Họ và tên</label>
-                        <input type="text" id="hoTen" class="form-control" placeholder="Nguyễn Văn A" required>
+                        <input type="text" id="hoTen" class="form-control" placeholder="Nguyễn Văn A" autocomplete="name" required>
                     </div>
 
                     <div class="md:col-6 form-field">
                         <label for="maSv" class="form-label fw-semibold">Mã sinh viên</label>
-                        <input type="text" id="maSv" class="form-control" placeholder="2251172001" required>
+                        <input type="text" id="maSv" class="form-control" placeholder="2251172001" inputmode="numeric" required>
                     </div>
 
                     <div class="md:col-6 form-field">
                         <label for="email" class="form-label fw-semibold">Email</label>
-                        <input type="email" id="email" class="form-control" placeholder="sv@tlu.edu.vn" required>
+                        <input type="email" id="email" class="form-control" placeholder="sv@tlu.edu.vn" autocomplete="email" required>
                     </div>
 
                     <div class="md:col-6 form-field">
@@ -75,7 +75,7 @@
                     </div>
                 </form>
 
-                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert"></div>
+                <div id="ketQua" class="alert theme-success mt-5 mb-0 d-none" role="alert" aria-live="polite"></div>
             </div>
         </section>
     </main>
