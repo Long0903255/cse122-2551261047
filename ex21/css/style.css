@@ -36,3 +36,29 @@ body {
         "banner banner banner"
         "menu main qc";
 }
+
+.banner {
+    grid-area: banner;
+    background-color: var(--primary-red);
+    background-image: url("../images/Nen_banner.jpg");
+    background-size: cover;
+    background-position: center;
+    color: var(--white-color);
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 16px 22px;
+}
+
+.logo-banner {
+    height: 44px;
+    width: auto;
+    display: block;
+    border-radius: 6px;
+}
+
+.banner h1 {
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
