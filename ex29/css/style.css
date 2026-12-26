@@ -42,6 +42,10 @@ body {
     border-radius: 6px;
 }
 
+.table {
+    margin-bottom: 0;
+}
+
 .table .badge {
     min-width: 56px;
     padding: 0.35em 0.7em;
