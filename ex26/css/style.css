@@ -14,3 +14,14 @@ body {
     border-radius: var(--card-radius);
     overflow: hidden;
 }
+
+.club-card .card-header {
+    padding: 0.9rem 1.5rem;
+}
+
+.form-field input.radio,
+.form-field input.check,
+.form-field input.radio + label,
+.form-field input.check + label {
+    cursor: pointer;
+}
