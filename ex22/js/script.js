@@ -21,6 +21,7 @@ const docCheDoDaLuu = () => {
 const apDungCheDo = (laToi) => {
     document.body.classList.toggle("toi", laToi);
     nutCheDo.setAttribute("aria-checked", String(laToi));
+    nutCheDo.title = laToi ? "Chuyển sang chế độ Sáng" : "Chuyển sang chế độ Tối";
     trangThaiEl.textContent = laToi
         ? "Đây là giao diện ở chế độ TỐI (đang bật)."
         : "Đây là giao diện ở chế độ SÁNG (đang bật).";
