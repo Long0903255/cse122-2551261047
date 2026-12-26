@@ -64,3 +64,9 @@ body {
 .btn-solid:active {
     transform: translateY(1px);
 }
+
+@media (max-width: 1023.98px) {
+    :root {
+        --card-img-height: 190px;
+    }
+}
