@@ -53,3 +53,14 @@ body {
     outline: 2px solid var(--focus-outline);
     outline-offset: 2px;
 }
+
+.accordion-icon {
+    width: 1rem;
+    height: 1rem;
+    flex-shrink: 0;
+    transition: transform var(--transition-speed) ease;
+}
+
+.btn-solid:active {
+    transform: translateY(1px);
+}
