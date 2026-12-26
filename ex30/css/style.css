@@ -80,12 +80,14 @@ html {
 @media (max-width: 767.98px) {
     .sidebar {
         width: 100%;
+        padding: 1rem 1.25rem;
     }
 
     .sidebar .nav {
         flex-direction: row;
         flex-wrap: wrap;
         gap: 0.4rem;
+        margin-top: 0.75rem;
     }
 
     .sidebar .nav-item {
@@ -114,11 +116,13 @@ html {
     }
 
     .sidebar .nav-link,
+    .btn-solid,
     #thong-ke .card {
         transition: none;
     }
 
-    #thong-ke .card:hover {
+    #thong-ke .card:hover,
+    .btn-solid:active {
         transform: none;
     }
 }
