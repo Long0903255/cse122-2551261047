@@ -178,3 +178,40 @@ body {
         transform: translateY(-4px);
     }
 }
+
+@media (max-width: 480px) {
+    body {
+        padding: 28px 14px;
+    }
+
+    .pricing-header {
+        margin-bottom: 24px;
+    }
+
+    .pricing-header h1 {
+        font-size: 24px;
+    }
+
+    .plan {
+        padding: 22px 18px;
+    }
+
+    .price {
+        font-size: 32px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .plan,
+    .plan-btn {
+        transition: none;
+    }
+
+    .plan:hover {
+        transform: none;
+    }
+
+    .plan.hot:hover {
+        transform: translateY(-10px);
+    }
+}
