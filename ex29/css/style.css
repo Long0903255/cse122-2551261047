@@ -30,6 +30,10 @@ body {
     font-variant-numeric: tabular-nums;
 }
 
+.table tbody th {
+    font-weight: 400;
+}
+
 .table tbody tr {
     transition: background-color var(--transition-speed) ease;
 }
