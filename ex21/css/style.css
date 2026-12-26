@@ -77,6 +77,17 @@ body {
     line-height: 1.45;
     padding: 11px 16px;
     border-bottom: 1px solid var(--menu-divider);
+    transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.menu-doc a:hover {
+    background-color: var(--menu-hover);
+    padding-left: 20px;
+}
+
+.menu-doc a:focus-visible {
+    outline: 2px solid var(--yellow-box);
+    outline-offset: -2px;
 }
 
 .menu-doc a[aria-current="page"] {
@@ -117,6 +128,18 @@ main h2 {
     text-decoration: none;
     font-size: 13.5px;
     font-weight: 700;
+    transition: color 0.15s ease;
+}
+
+.hop-vang a:hover {
+    color: var(--primary-red);
+    text-decoration: underline;
+}
+
+.hop-vang a:focus-visible {
+    outline: 2px solid var(--primary-red);
+    outline-offset: 2px;
+    border-radius: 3px;
 }
 
 .khung-nd {
