@@ -33,3 +33,26 @@ ex29/
 1. Mở thư mục `ex29` bằng **Visual Studio Code** (cần kết nối Internet để nạp Bootstrap 6 từ CDN).
 2. Mở `ex29/index.html` bằng **Live Server** hoặc trực tiếp trên trình duyệt web.
 3. Thử rê chuột qua từng hàng dữ liệu, bấm chọn trang `1`, `2`, `3` / `Trước` / `Sau` để kiểm tra tương tác phân trang, và thu hẹp cửa sổ trình duyệt xuống `<= 575px` để thấy thanh cuộn ngang của `.table-responsive`.
+
+## 5. Kết quả thực hiện
+
+- Xây dựng khung `.card.shadow-sm > .card-body.p-7` trên nền `body.bg-1` với thanh tiêu đề gồm `h4.fw-bold.mb-0` (**Bảng kết quả học tập**) bên trái và huy hiệu `.badge.badge-lg.theme-primary` (**Học kỳ 2 - 2026**) bên phải.
+- Thiết kế bảng dữ liệu đáp ứng `.table-responsive > table.table.table-striped.table-hover.align-middle` có đầu bảng tối màu `<thead data-bs-theme="dark">` gồm 6 cột (`#`, `Mã SV`, `Họ và tên`, `Lớp`, `Điểm TB`, `Trạng thái`) và 5 sinh viên đầy đủ theo đề bài (4 huy hiệu `.badge.theme-success` *Đạt* và 1 huy hiệu `.badge.theme-warning` *Thi lại*).
+- Bố trí thanh phân trang căn giữa `ul.pagination.justify-content-center.mb-0` gồm **Trước** (`.disabled`), trang **1** (`.active`, `aria-current="page"`), **2**, **3** và **Sau**, kèm đoạn `<script type="module">` cập nhật trạng thái trang đang chọn khi bấm.
+- Đã kiểm tra cuộn ngang `.table-responsive` hoạt động trơn tru trên màn hình hẹp không làm vỡ khung trang.
+
+### Ảnh kết quả
+
+![Ảnh kết quả](images/avatar.jpg)
+
+## 6. Thông tin sinh viên
+
+- Họ và tên: Nguyễn Thành Long
+- Mã sinh viên: 2551261047
+- Lớp: 67TTNT2
+- Môn học: Web Programming
+
+## 7. Ghi chú
+
+- Bài tập áp dụng đầy đủ chuẩn Bootstrap 6 mới (dùng `data-bs-theme="dark"` trên `<thead>` thay `.table-dark`, dùng `theme-*` thay `text-bg-*`, dùng `bg-1`, `p-7`, `mb-5`).
+- Thư mục `images/` chỉ chứa ảnh chụp sản phẩm `avatar.jpg` phục vụ trình bày trong `README.md`.
