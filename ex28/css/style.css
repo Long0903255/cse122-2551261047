@@ -17,3 +17,13 @@ body {
     height: var(--slide-height);
     object-fit: cover;
 }
+
+.carousel-item > div {
+    max-width: min(var(--caption-max-width), 85%);
+    width: max-content;
+    backdrop-filter: blur(2px);
+}
+
+.tab-content {
+    line-height: 1.65;
+}
