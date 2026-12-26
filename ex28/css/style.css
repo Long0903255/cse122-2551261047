@@ -1,1 +1,14 @@
-/* Bài 28: Trình chiếu ảnh Carousel & Tabs (Bootstrap 6) */
+:root {
+    --page-max-width: 900px;
+    --slide-height: 360px;
+    --caption-max-width: 420px;
+    --focus-outline: #0d6efd;
+}
+
+body {
+    min-height: 100vh;
+}
+
+.container {
+    max-width: var(--page-max-width);
+}
