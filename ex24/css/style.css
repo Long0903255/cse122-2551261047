@@ -123,10 +123,10 @@ body {
 .features {
     list-style: none;
     flex: 1;
-    margin-bottom: 24px;
+    margin-bottom: 26px;
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 11px;
     color: var(--text-color);
     font-size: 14px;
     line-height: 1.5;
@@ -156,6 +156,10 @@ body {
 
 .plan-btn.primary:hover {
     background-color: var(--primary-hover);
+}
+
+.plan-btn:active {
+    transform: translateY(1px);
 }
 
 .plan-btn:focus-visible {
