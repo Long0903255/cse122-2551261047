@@ -9,9 +9,23 @@ const hideResult = () => {
     ketQuaBox.classList.add('d-none');
 };
 
+const validateNotBlank = (input, message) => {
+    if (input.value.trim() === '') {
+        input.setCustomValidity(message);
+    } else {
+        input.setCustomValidity('');
+    }
+};
+
 if (frmClb) {
+    hoTenInput.addEventListener('input', () => hoTenInput.setCustomValidity(''));
+    maSvInput.addEventListener('input', () => maSvInput.setCustomValidity(''));
+
     frmClb.addEventListener('submit', (e) => {
         e.preventDefault();
+
+        validateNotBlank(hoTenInput, 'Vui lòng nhập họ và tên hợp lệ.');
+        validateNotBlank(maSvInput, 'Vui lòng nhập mã sinh viên hợp lệ.');
 
         if (!frmClb.checkValidity()) {
             frmClb.reportValidity();
@@ -27,5 +41,11 @@ if (frmClb) {
 
         ketQuaBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
         ketQuaBox.classList.remove('d-none');
+    });
+
+    frmClb.addEventListener('reset', () => {
+        hoTenInput.setCustomValidity('');
+        maSvInput.setCustomValidity('');
+        hideResult();
     });
 }
