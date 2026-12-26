@@ -33,3 +33,17 @@ body {
 .card-text {
     line-height: 1.55;
 }
+
+.accordion {
+    border-radius: 0.5rem;
+    overflow: hidden;
+}
+
+.accordion-header {
+    cursor: pointer;
+    font-weight: 600;
+}
+
+.dialog-body {
+    line-height: 1.65;
+}
