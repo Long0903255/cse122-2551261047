@@ -62,3 +62,24 @@ body {
     font-weight: 700;
     letter-spacing: 0.2px;
 }
+
+.menu-doc {
+    grid-area: menu;
+    background: linear-gradient(180deg, var(--primary-red), var(--dark-red));
+    padding: 12px 0;
+}
+
+.menu-doc a {
+    display: block;
+    color: var(--white-color);
+    text-decoration: none;
+    font-size: 14px;
+    line-height: 1.45;
+    padding: 11px 16px;
+    border-bottom: 1px solid var(--menu-divider);
+}
+
+.menu-doc a[aria-current="page"] {
+    font-weight: 700;
+    background-color: var(--menu-hover);
+}
