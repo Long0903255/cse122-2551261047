@@ -81,3 +81,15 @@ body {
         padding-bottom: 1.25rem;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .card,
+    .accordion-icon {
+        transition: none;
+    }
+
+    .card:hover,
+    .btn-solid:active {
+        transform: none;
+    }
+}
