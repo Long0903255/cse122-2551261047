@@ -32,3 +32,29 @@ ex26/
 1. Mở thư mục `ex26` bằng **Visual Studio Code** (cần kết nối Internet để nạp Bootstrap 6 từ CDN).
 2. Mở `ex26/index.html` bằng **Live Server** hoặc trực tiếp trên trình duyệt web.
 3. Điền đầy đủ Họ và tên, Mã sinh viên, Email, chọn Lớp, Kỹ năng yêu thích và bấm **Đăng ký ngay** để xem hộp thông báo xanh lá; bấm **Nhập lại** để xóa biểu mẫu và ẩn thông báo.
+
+## 5. Kết quả thực hiện
+
+- Hoàn thiện thẻ biểu mẫu `.card.club-card.shadow-sm.mx-auto` rộng tối đa `720px`, tiêu đề nền xanh lá `.bg-success.fg-contrast-success.fw-bold.fs-lg` hiển thị **Đăng ký Câu lạc bộ Lập trình Web**.
+- Bố trí lưới biểu mẫu `form#frmClb.row.g-5` với thuộc tính `data-bs-validate`:
+  - 2 cột `.md:col-6.form-field` cho *Họ và tên*, *Mã sinh viên*, *Email* và *Lớp* (`<select class="form-control">` gồm `64KTPM1`, `64KTPM2`, `64CNTT1`, `64HTTT1`).
+  - Nhóm radio nằm ngang `.d-flex.flex-wrap.gap-7` gồm 3 kỹ năng (*HTML5 / CSS3* chọn sẵn, *JavaScript*, *Bootstrap 6*).
+  - Ô nhập *Mục tiêu tham gia* (`<textarea rows="3">`), ô cam kết `input.check` chọn sẵn và cặp nút **Nhập lại** / **Đăng ký ngay**.
+- Chức năng JavaScript trong `js/script.js` kiểm tra hợp lệ, chặn gửi khi bỏ trống hoặc chỉ nhập khoảng trắng, hiển thị dòng `Đăng ký thành công: Họ tên (Mã SV - Lớp) | Kỹ năng: ...` trong hộp `#ketQua` (`.alert.theme-success`) và tự động ẩn khi bấm **Nhập lại**.
+- Giao diện hiển thị gọn gàng trên màn hình điện thoại (`<= 575.98px`) với các trường xếp 1 cột và 2 nút hành động trải rộng 100%.
+
+### Ảnh kết quả
+
+![Ảnh kết quả](images/avatar.jpg)
+
+## 6. Thông tin sinh viên
+
+- Họ và tên: Nguyễn Thành Long
+- Mã sinh viên: 2551261047
+- Lớp: 67TTNT2
+- Môn học: Web Programming
+
+## 7. Ghi chú
+
+- Bài tập áp dụng đầy đủ chuẩn Bootstrap 6 mới (bỏ `.form-select`, `.form-check`, `.btn`, `.was-validated`; dùng `.form-field`, `.radio`, `.check`, `.btn-solid`, `data-bs-validate`).
+- Thư mục `images/` chỉ lưu ảnh chụp màn hình sản phẩm `avatar.jpg` phục vụ báo cáo trong `README.md`.
