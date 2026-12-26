@@ -64,6 +64,17 @@ footer {
     font-size: 0.9rem;
 }
 
+@media (max-width: 1023.98px) {
+    .drawer .navbar-nav {
+        gap: 0.25rem;
+    }
+
+    .drawer .nav-link {
+        padding-top: 0.65rem;
+        padding-bottom: 0.65rem;
+    }
+}
+
 @media (max-width: 767.98px) {
     :root {
         --card-img-height: 200px;
