@@ -87,6 +87,18 @@ body {
     .tab-content {
         padding: 1rem;
     }
+
+    .carousel-item > div {
+        max-width: 72%;
+    }
+
+    .carousel-item > div h5 {
+        font-size: 0.95rem;
+    }
+
+    .carousel-item > div p {
+        font-size: 0.8rem;
+    }
 }
 
 @media (prefers-reduced-motion: reduce) {
