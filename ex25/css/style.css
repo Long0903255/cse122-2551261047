@@ -1,1 +1,16 @@
-/* Bài 25: Trang du lịch với Navbar & Grid (Bootstrap 6) */
+:root {
+    --card-img-height: 180px;
+    --card-hover-shadow: rgba(15, 23, 42, 0.14);
+    --transition-speed: 0.25s;
+    --focus-outline: #0d6efd;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main {
+    flex: 1;
+}
