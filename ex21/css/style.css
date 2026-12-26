@@ -209,3 +209,33 @@ main h2 {
         max-width: 180px;
     }
 }
+
+@media (max-width: 640px) {
+    .khung-4-vung {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        grid-template-areas:
+            "banner"
+            "menu"
+            "main"
+            "qc";
+    }
+
+    .banner {
+        padding: 14px 16px;
+        gap: 12px;
+    }
+
+    .banner h1 {
+        font-size: 18px;
+    }
+
+    main {
+        padding: 16px;
+    }
+
+    .quang-cao {
+        flex-wrap: wrap;
+        padding: 14px 16px;
+    }
+}
