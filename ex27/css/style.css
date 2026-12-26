@@ -44,6 +44,10 @@ body {
     font-weight: 600;
 }
 
+.dialog {
+    width: min(520px, calc(100% - 2rem));
+}
+
 .dialog-body {
     line-height: 1.65;
 }
