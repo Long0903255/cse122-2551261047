@@ -42,3 +42,11 @@ body {
     font-size: 14px;
     color: var(--muted-color);
 }
+
+.luoi-anh {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    max-width: 1000px;
+    margin: 0 auto;
+}
