@@ -70,3 +70,14 @@ body {
         --card-img-height: 190px;
     }
 }
+
+@media (max-width: 575.98px) {
+    :root {
+        --card-img-height: 200px;
+    }
+
+    body.py-7 {
+        padding-top: 1.25rem;
+        padding-bottom: 1.25rem;
+    }
+}
