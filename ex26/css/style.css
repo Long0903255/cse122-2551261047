@@ -69,3 +69,13 @@ textarea.form-control {
         margin-right: 0;
     }
 }
+
+@media (prefers-reduced-motion: reduce) {
+    .club-card .btn-solid {
+        transition: none;
+    }
+
+    .club-card .btn-solid:active {
+        transform: none;
+    }
+}
