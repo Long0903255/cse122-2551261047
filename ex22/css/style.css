@@ -80,3 +80,39 @@ body.toi .cong-gat {
 body.toi .cong-gat::after {
     transform: translateX(32px);
 }
+
+.danh-sach-the {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+.the {
+    background-color: var(--the);
+    border: 1px solid var(--vien);
+    border-radius: 10px;
+    padding: 18px 20px;
+}
+
+.the h2 {
+    color: var(--nhan);
+    font-size: 16.5px;
+    font-weight: 700;
+    margin-bottom: 6px;
+}
+
+.the p {
+    font-size: 14px;
+    line-height: 1.55;
+}
+
+.the code {
+    font-family: "Courier New", monospace;
+    font-size: 13px;
+}
+
+.trang-thai {
+    font-size: 13px;
+    opacity: 0.85;
+    padding-top: 4px;
+}
