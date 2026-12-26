@@ -26,6 +26,7 @@ body {
     color: var(--chu);
     font-family: Arial, Helvetica, sans-serif;
     padding: 36px 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .khung-trang {
@@ -58,6 +59,7 @@ body {
     background-color: var(--vien);
     cursor: pointer;
     flex-shrink: 0;
+    transition: background-color 0.3s ease, border-color 0.3s ease;
 }
 
 .cong-gat::after {
@@ -70,6 +72,7 @@ body {
     border-radius: 50%;
     background-color: #ffffff;
     box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+    transition: transform 0.3s ease;
 }
 
 body.toi .cong-gat {
@@ -92,6 +95,7 @@ body.toi .cong-gat::after {
     border: 1px solid var(--vien);
     border-radius: 10px;
     padding: 18px 20px;
+    transition: background-color 0.3s ease, border-color 0.3s ease, transform 0.2s ease;
 }
 
 .the h2 {
@@ -99,6 +103,7 @@ body.toi .cong-gat::after {
     font-size: 16.5px;
     font-weight: 700;
     margin-bottom: 6px;
+    transition: color 0.3s ease;
 }
 
 .the p {
