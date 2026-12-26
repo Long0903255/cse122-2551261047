@@ -9,6 +9,7 @@
     --text-color: #1f2937;
     --menu-divider: rgba(255, 255, 255, 0.22);
     --menu-hover: rgba(255, 255, 255, 0.14);
+    --shadow-soft: rgba(0, 0, 0, 0.1);
 }
 
 * {
@@ -35,12 +36,13 @@ body {
     grid-template-areas:
         "banner banner banner"
         "menu main qc";
+    box-shadow: 0 8px 28px var(--shadow-soft);
 }
 
 .banner {
     grid-area: banner;
     background-color: var(--primary-red);
-    background-image: url("../images/Nen_banner.jpg");
+    background-image: linear-gradient(90deg, rgba(198, 40, 40, 0.88), rgba(142, 0, 0, 0.82)), url("../images/Nen_banner.jpg");
     background-size: cover;
     background-position: center;
     color: var(--white-color);
@@ -157,8 +159,14 @@ main h2 {
 .noi-dung-mau {
     text-align: center;
     font-size: 15px;
-    line-height: 1.7;
-    padding: 12px 10px;
+    line-height: 1.75;
+    padding: 16px 12px;
+    background-color: var(--page-bg);
+    border-radius: 6px;
+}
+
+.noi-dung-mau p:first-child {
+    font-weight: 700;
 }
 
 .quang-cao {
@@ -176,4 +184,6 @@ main h2 {
     height: auto;
     display: block;
     border-radius: 6px;
+    border: 1px solid var(--panel-border);
+    box-shadow: 0 3px 10px var(--shadow-soft);
 }
