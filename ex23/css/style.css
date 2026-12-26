@@ -58,3 +58,21 @@ body {
     box-shadow: 0 8px 20px var(--card-shadow);
     cursor: pointer;
 }
+
+.o-anh img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    display: block;
+    transform: scale(1.02);
+}
+
+.lop-phu {
+    position: absolute;
+    inset: auto 0 0 0;
+    padding: 10px 14px;
+    color: var(--white-color);
+    font-size: 14px;
+    font-weight: 600;
+    background: linear-gradient(transparent, var(--overlay-dark));
+}
