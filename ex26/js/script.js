@@ -17,7 +17,7 @@ const validateNotBlank = (input, message) => {
     }
 };
 
-if (frmClb) {
+if (frmClb && ketQuaBox) {
     hoTenInput.addEventListener('input', () => hoTenInput.setCustomValidity(''));
     maSvInput.addEventListener('input', () => maSvInput.setCustomValidity(''));
 
@@ -41,6 +41,10 @@ if (frmClb) {
 
         ketQuaBox.textContent = `Đăng ký thành công: ${hoTen} (${maSv} - ${lop}) | Kỹ năng: ${kyNang}`;
         ketQuaBox.classList.remove('d-none');
+
+        if (typeof ketQuaBox.scrollIntoView === 'function') {
+            ketQuaBox.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
     });
 
     frmClb.addEventListener('reset', () => {
